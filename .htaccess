@@ -1,0 +1,5 @@
+# Bloqueia o acesso público aos documentos pessoais (contêm CPF, RG etc.)
+RedirectMatch 403 (?i)^/?(.*/)?PROVAS[^/]*TITULOS
+<FilesMatch "\.pdf$">
+  Require all denied
+</FilesMatch>

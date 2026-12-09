@@ -1,0 +1,11 @@
+# Documentos pessoais (CPF, RG, comprovantes): nunca versionar
+PROVAS E TITULOS IFAL/
+*.pdf
+
+# Sistema / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/

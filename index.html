@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kleber Galvão | Professor e Pesquisador em Computação</title>
+  <meta name="description" content="Portfólio de Kleber José Araújo Galvão Filho — professor do IFAM Campus Parintins, mestrando em Informática (UFAL), pesquisador em tecnologias educacionais e IA aplicada à educação.">
+  <meta property="og:title" content="Kleber Galvão | Professor e Pesquisador em Computação">
+  <meta property="og:description" content="Professor do IFAM Campus Parintins. Docência em computação, desenvolvimento de sistemas e pesquisa em tecnologias educacionais.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2310b981'/><text x='50' y='66' font-size='50' font-family='Arial' font-weight='700' fill='%23062019' text-anchor='middle'>KG</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== Navegação ===== -->
+  <header class="nav" id="topo">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="Início">
+        <span class="nav__mark">KG</span>
+        <span class="nav__name">Kleber Galvão</span>
+      </a>
+      <nav class="nav__links" id="menu" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#pesquisa">Pesquisa</a>
+        <a href="#areas">Áreas</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#publicacoes">Publicações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow"><span class="dot"></span> Professor no IFAM · Campus Parintins</p>
+          <h1>Kleber José Araújo<br><span class="grad">Galvão Filho</span></h1>
+          <p class="hero__lead">
+            Professor e pesquisador em <strong>Ciência da Computação</strong>. Ensino programação,
+            desenvolvimento web e sistemas, e pesquiso <strong>tecnologias educacionais</strong> e
+            <strong>IA aplicada à aprendizagem</strong>. Mestrando em Informática (UFAL), desenvolvendo o
+            projeto <strong>ARHOS</strong>.
+          </p>
+          <div class="hero__cta">
+            <a href="#pesquisa" class="btn btn--primary">Conhecer o ARHOS</a>
+            <a href="#contato" class="btn btn--ghost">Entrar em contato</a>
+          </div>
+          <ul class="hero__ids">
+            <li><a href="http://lattes.cnpq.br/9125472624330411" target="_blank" rel="noopener">Currículo Lattes ↗</a></li>
+            <li><a href="https://orcid.org/0009-0001-1591-0272" target="_blank" rel="noopener">ORCID ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/klebergalvaofilho/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/kgfilho" target="_blank" rel="noopener">GitHub ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="hero__card reveal">
+          <div class="avatar">
+            <img src="assets/img/foto.jpg" alt="Foto de Kleber Galvão" width="640" height="640" onerror="this.remove()">
+            <span>KG</span>
+          </div>
+          <div class="terminal" aria-label="Resumo em formato de código">
+<pre><code><span class="c">// perfil.py</span>
+<span class="k">class</span> <span class="f">Professor</span>:
+  nome    = <span class="s">"Kleber Galvão"</span>
+  atuacao = <span class="s">"IFAM Parintins"</span>
+  pesquisa = [<span class="s">"IA + Educação"</span>,
+              <span class="s">"Learning Analytics"</span>,
+              <span class="s">"LLM explicável"</span>]
+  mestrado = <span class="s">"Informática · UFAL"</span>
+  projeto  = <span class="s">"ARHOS"</span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats reveal">
+          <li><strong data-count="12">0</strong><span>anos de docência</span></li>
+          <li><strong data-count="15">0</strong><span>anos em TI</span></li>
+          <li><strong data-count="6">0</strong><span>publicações científicas</span></li>
+          <li><strong data-count="4">0</strong><span>títulos acadêmicos</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Sobre ===== -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="section__head reveal">
+          <p class="kicker">01 · Sobre</p>
+          <h2>Da indústria de software para a sala de aula</h2>
+        </div>
+        <div class="about__body reveal">
+          <p>
+            Sou bacharel em <strong>Ciência da Computação pela UFAL</strong> e mestrando em
+            <strong>Informática</strong> na mesma universidade, com pesquisa em tecnologias educacionais.
+            Tenho especializações em <strong>Docência para a Educação Profissional e Tecnológica (IFES)</strong>
+            e <strong>MBA em Gerenciamento de Projetos de TI</strong>.
+          </p>
+          <p>
+            Passei mais de uma década desenvolvendo sistemas e gerenciando projetos de software, inclusive
+            como sócio da Imediatus Soluções Digitais. Desde 2014 atuo na educação profissional e tecnológica:
+            PRONATEC, ensino superior, rede estadual de Alagoas, IFAL, FANtech, SENAI e, atualmente, o
+            <strong>Instituto Federal do Amazonas, Campus Parintins</strong>.
+          </p>
+          <p>
+            Trabalho principalmente com linguagens de programação, desenvolvimento web, sistemas distribuídos,
+            inteligência artificial, ciência de dados e metodologias de ensino em computação. Também tenho
+            experiência com inclusão digital, modelagem 3D e desenvolvimento de jogos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pesquisa · ARHOS ===== -->
+    <section class="section section--alt research" id="pesquisa">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">02 · Pesquisa de mestrado</p>
+          <h2>ARHOS <span class="muted-h">Arquitetura de Recomendação Híbrida para Orientação e Suporte Docente</span></h2>
+        </div>
+
+        <div class="research__intro">
+          <div class="reveal">
+            <p class="research__lead">
+              Na Educação Híbrida, o professor acompanha dois ambientes ao mesmo tempo. Na sala de aula, observa
+              autonomia, participação e compreensão. No ambiente virtual, as plataformas registram acessos, entregas e
+              desempenho. Essas evidências raramente chegam ao professor integradas, o que aumenta a <em>carga de orquestração</em>.
+            </p>
+            <p>
+              O ARHOS é um <strong>sistema de apoio à decisão docente</strong>. Ele integra essas evidências, identifica
+              perfis de aprendizagem e sugere intervenções pedagógicas explicáveis para um estudante, um grupo ou a turma.
+              Não substitui o professor: <strong>cada recomendação pode ser aprovada, adaptada ou rejeitada</strong>.
+            </p>
+          </div>
+          <blockquote class="research__q reveal">
+            <span>Questão de pesquisa</span>
+            Como apoiar docentes da Educação Híbrida na interpretação de evidências de aprendizagem e no
+            planejamento de intervenções pedagógicas contextualizadas?
+          </blockquote>
+        </div>
+
+        <!-- Fluxo da arquitetura -->
+        <div class="flow reveal" aria-label="Fluxo da arquitetura ARHOS">
+          <div class="flow__inputs">
+            <span class="flow__label">3 fontes de evidência</span>
+            <div class="flow__src">Contexto curricular<small>assunto, recursos e prazos</small></div>
+            <div class="flow__src">Rubricas pedagógicas<small>avaliação qualitativa do professor</small></div>
+            <div class="flow__src">Rastros do AVA<small>acessos, entregas e desempenho</small></div>
+          </div>
+          <div class="flow__arrow" aria-hidden="true"></div>
+          <ol class="flow__steps">
+            <li><b>1</b><div><h4>Entrada e Integração</h4><p>Valida e unifica as fontes de dados</p></div></li>
+            <li><b>2</b><div><h4>Analítico</h4><p>Métricas, zonas pedagógicas e perfis de aprendizagem</p></div></li>
+            <li><b>3</b><div><h4>Recomendação</h4><p>Liga cada perfil a intervenções por árvore de decisão</p></div></li>
+            <li><b>4</b><div><h4>Mediação Textual</h4><p>Um LLM escreve a explicação em linguagem natural</p></div></li>
+          </ol>
+          <div class="flow__arrow" aria-hidden="true"></div>
+          <div class="flow__teacher">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>
+            <h4>Professor</h4>
+            <p>aprova · adapta · rejeita</p>
+            <span class="flow__loop">human-in-the-loop</span>
+          </div>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <h4>Supervisão humana contínua</h4>
+            <p>Nenhum módulo decide sozinho. O sistema só registra uma recomendação depois que o professor decide sobre ela.</p>
+          </article>
+          <article class="principle reveal">
+            <h4>Explicabilidade pedagógica</h4>
+            <p>Cada orientação vem com as evidências e os critérios que a sustentam, escritos em linguagem de professor.</p>
+          </article>
+          <article class="principle reveal">
+            <h4>Privacidade por projeto</h4>
+            <p>O LLM só recebe dados pseudonimizados. Os nomes dos estudantes não saem do ambiente da instituição.</p>
+          </article>
+          <article class="principle reveal">
+            <h4>LLM só como mediação</h4>
+            <p>O modelo de linguagem não calcula métricas nem diagnostica. Ele só transforma resultados prontos em texto claro.</p>
+          </article>
+        </div>
+
+        <div class="research__foot reveal">
+          <div>
+            <span class="flow__label">Stack</span>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>SQLite</li><li>LLM (provedor configurável)</li><li>Learning Analytics</li></ul>
+          </div>
+          <div>
+            <span class="flow__label">Método</span>
+            <p><em>Design Science Research</em>, com avaliação junto a professores quanto à clareza, utilidade e aplicabilidade.</p>
+          </div>
+          <div>
+            <span class="flow__label">Orientação</span>
+            <p>Prof. Dr. Ranilson Oscar Araújo Paiva · PPGI/UFAL</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Áreas & Habilidades ===== -->
+    <section class="section" id="areas">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">03 · Áreas de atuação</p>
+          <h2>No que eu trabalho</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 0 0-4 4v1a3 3 0 0 0-2 5 3 3 0 0 0 2 5 4 4 0 0 0 8 0 3 3 0 0 0 2-5 3 3 0 0 0-2-5V7a4 4 0 0 0-4-4z"/><path d="M12 3v18"/></svg>
+            </div>
+            <h3>IA na Educação</h3>
+            <p>LLMs, arquiteturas multiagente, geração automática de questões e guias de estudo personalizados.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6M8 11h6"/></svg>
+            </div>
+            <h3>Tecnologias Educacionais</h3>
+            <p>Autorregulação da aprendizagem, ambientes virtuais e análise de dados educacionais.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>
+            </div>
+            <h3>Engenharia de Software</h3>
+            <p>Desenvolvimento web full stack, APIs REST, gerenciamento de projetos e estimativa ágil.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            </div>
+            <h3>Educação Profissional</h3>
+            <p>Ensino técnico em programação, redes, banco de dados, manutenção e suporte em informática.</p>
+          </article>
+        </div>
+
+        <div class="skills reveal">
+          <div class="skills__group">
+            <h4>Linguagens</h4>
+            <ul class="tags"><li>Python</li><li>Java</li><li>PHP</li><li>JavaScript</li><li>C#</li><li>HTML/CSS</li></ul>
+          </div>
+          <div class="skills__group">
+            <h4>Frameworks &amp; ferramentas</h4>
+            <ul class="tags"><li>Laravel</li><li>Vue.js</li><li>Android</li><li>Unity</li><li>.NET</li><li>REST / SOAP</li></ul>
+          </div>
+          <div class="skills__group">
+            <h4>Dados &amp; infraestrutura</h4>
+            <ul class="tags"><li>MySQL</li><li>Oracle</li><li>Redes de Computadores</li><li>Sistemas Distribuídos</li><li>Ciência de Dados</li></ul>
+          </div>
+          <div class="skills__group">
+            <h4>Outros</h4>
+            <ul class="tags"><li>Modelagem 3D</li><li>Jogos digitais</li><li>Gestão de projetos (PMBOK)</li><li>Tecnologias assistivas</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experiência ===== -->
+    <section class="section section--alt" id="experiencia">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">04 · Trajetória</p>
+          <h2>Experiência profissional</h2>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Tipo de experiência">
+          <button class="tab is-active" role="tab" aria-selected="true" aria-controls="exp-docencia" id="tab-docencia">Docência</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="exp-ti" id="tab-ti">Tecnologia da Informação</button>
+        </div>
+
+        <ol class="timeline" id="exp-docencia" role="tabpanel" aria-labelledby="tab-docencia">
+          <li class="tl reveal tl--current">
+            <span class="tl__date">2026 — atual</span>
+            <h3>Professor</h3>
+            <p class="tl__org">Instituto Federal do Amazonas (IFAM) · Campus Parintins</p>
+            <p>Docência na área de Informática na Rede Federal de Educação Profissional, Científica e Tecnológica.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">07/2025 — 04/2026</span>
+            <h3>Instrutor de Informática</h3>
+            <p class="tl__org">SENAI · Departamento Regional de Alagoas</p>
+            <p>Planejamento e mediação de aulas na Metodologia SENAI, elaboração de itens de avaliação por TRI, materiais didáticos e projetos integradores.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">03/2024 — 06/2025</span>
+            <h3>Professor</h3>
+            <p class="tl__org">Faculdade de Negócios · FANtech</p>
+            <p>Cursos técnicos em Programação, Administração, Logística e RH. Algoritmos, front-end, back-end (Java/Python), REST API e SOAP, projeto full stack, redes e usabilidade web/mobile.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">02/2025 — 07/2025</span>
+            <h3>Professor bolsista</h3>
+            <p class="tl__org">Secretaria de Educação do Estado de Alagoas (SEDUC-AL)</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">05/2022 — 05/2024</span>
+            <h3>Professor Substituto (40h)</h3>
+            <p class="tl__org">Instituto Federal de Alagoas (IFAL) · Campus Viçosa</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">03/2017 — 12/2023</span>
+            <h3>Professor Monitor</h3>
+            <p class="tl__org">Secretaria de Estado da Educação de Alagoas</p>
+            <p>Curso Técnico em Manutenção e Suporte em Informática nas escolas estaduais de ensino integral Marcos Antônio Cavalcanti Silva, Joaquin Diegues e Geraldo Melo.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">03/2014 — 03/2017</span>
+            <h3>Professor</h3>
+            <p class="tl__org">Centro Universitário Maurício de Nassau (UNINASSAU)</p>
+            <p>Modelagem 3D, modelagem de cenário e de personagem, desenvolvimento e design de websites.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">09/2014 — 02/2017</span>
+            <h3>Professor bolsista PRONATEC</h3>
+            <p class="tl__org">Escolas estaduais de Alagoas</p>
+            <p>Programação, orientação a objetos, redes, banco de dados, programação para internet, WebGames, modelagem e animação 3D.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">10/2014 — 04/2015</span>
+            <h3>Bolsista de Iniciação à Docência</h3>
+            <p class="tl__org">Instituto Federal de Alagoas (IFAL)</p>
+          </li>
+        </ol>
+
+        <ol class="timeline" id="exp-ti" role="tabpanel" aria-labelledby="tab-ti" hidden>
+          <li class="tl reveal">
+            <span class="tl__date">09/2011 — 03/2024</span>
+            <h3>Sócio, Desenvolvedor de Sistemas e Gerente de Projetos</h3>
+            <p class="tl__org">Imediatus Soluções Digitais · Maceió/AL</p>
+            <p>Desenvolvimento de sistemas e soluções digitais, gestão de projetos de software da concepção à entrega, coordenação de equipes, levantamento de requisitos com clientes, implantação e manutenção.</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">01/2014 — 04/2014</span>
+            <h3>Analista de Desenvolvimento de Sistemas</h3>
+            <p class="tl__org">Darkmira Brasil Treinamento em Informática</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">07/2011 — 09/2011</span>
+            <h3>Programador de Sistemas de Informação</h3>
+            <p class="tl__org">KMF Análise e Desenvolvimento de Sistemas</p>
+          </li>
+          <li class="tl reveal">
+            <span class="tl__date">02/2011 — 04/2011</span>
+            <h3>Analista de Desenvolvimento de Sistemas</h3>
+            <p class="tl__org">Calixto Cursos</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Formação ===== -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">05 · Formação</p>
+          <h2>Formação acadêmica</h2>
+        </div>
+
+        <div class="edu">
+          <article class="edu__item reveal">
+            <span class="badge badge--live">Em andamento</span>
+            <h3>Mestrado em Informática</h3>
+            <p class="edu__org">Universidade Federal de Alagoas (UFAL) · 2025 —</p>
+            <p>Dissertação: <a href="#pesquisa" class="inline-link"><em>Arquitetura de Recomendação Híbrida para Orientação e Suporte Docente (ARHOS)</em></a>. Orientação: Prof. Ranilson Oscar Araújo Paiva · Coorientação: Prof. Ig Ibert Bittencourt.</p>
+          </article>
+          <article class="edu__item reveal">
+            <span class="badge">Especialização · 460h</span>
+            <h3>Docência para a Educação Profissional e Tecnológica</h3>
+            <p class="edu__org">Instituto Federal do Espírito Santo (IFES) · 2022 — 2023</p>
+            <p>Trabalho final: <em>Introdução à Programação em Python</em>.</p>
+          </article>
+          <article class="edu__item reveal">
+            <span class="badge">MBA · 720h</span>
+            <h3>Gerenciamento de Projetos de TI</h3>
+            <p class="edu__org">Centro de Ensino Superior Dom Alberto (CESDA) · 2020 — 2021</p>
+            <p>Trabalho final: <em>Pontos críticos no processo de gerenciamento de escopo</em>.</p>
+          </article>
+          <article class="edu__item reveal">
+            <span class="badge">Graduação</span>
+            <h3>Bacharelado em Ciência da Computação</h3>
+            <p class="edu__org">Universidade Federal de Alagoas (UFAL) · 2001 — 2007</p>
+            <p>TCC: <em>A Inclusão Digital no Estado de Alagoas</em>.</p>
+          </article>
+        </div>
+
+        <details class="extra reveal">
+          <summary>Formação complementar <span>(destaques)</span></summary>
+          <ul class="extra__list">
+            <li><b>2024</b> Educação Digital (130h) · Tecnologias Assistivas (80h) · Educação Especial e AEE (INCI)</li>
+            <li><b>2023</b> Cabista de Sistema de Telecomunicações (240h) · SEDUC-AL</li>
+            <li><b>2022</b> Desenvolvimento Web Avançado com PHP, Laravel e Vue.js (56h) · Arquitetura de Redes</li>
+            <li><b>2020</b> Desenvolvimento Android Completo (106h) · Unity: 7 jogos · Laravel Completo</li>
+            <li><b>2013</b> Gerenciamento de Projetos com base no PMBOK</li>
+            <li><b>2011</b> CDIA+ Certified Document Imaging Architect</li>
+            <li><b>2007–2010</b> Java Desktop · Oracle · C# .NET · PHP/MySQL · Manutenção de Computadores</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== Publicações ===== -->
+    <section class="section section--alt" id="publicacoes">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">06 · Produção científica</p>
+          <h2>Publicações</h2>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar publicações">
+          <button class="filter is-active" data-filter="all">Todas <span>6</span></button>
+          <button class="filter" data-filter="anais">Anais de congresso <span>3</span></button>
+          <button class="filter" data-filter="periodico">Periódicos <span>3</span></button>
+        </div>
+
+        <div class="pubs">
+          <article class="pub reveal" data-type="anais">
+            <div class="pub__meta"><span class="year">2025</span><span class="qualis">Qualis A3</span><span class="venue">SEMISH · CSBC 2025</span></div>
+            <h3>Guia de estudo personalizado com LLM e arquitetura multi-agente</h3>
+            <p class="pub__authors"><b>Galvão Filho, K. J. A.</b>; Paiva, R. O. A.; Neo, G. S.; Neo, A. V. B. S.; Costa, E. B.; Freitas Júnior, O. G.</p>
+            <p class="pub__src">Anais do LII Seminário Integrado de Software e Hardware (SEMISH 2025), SBC, p. 561.</p>
+          </article>
+
+          <article class="pub reveal" data-type="anais">
+            <div class="pub__meta"><span class="year">2025</span><span class="qualis">Qualis A3</span><span class="venue">WEI · CSBC 2025</span></div>
+            <h3>Framework de Cenários Baseados em Estratégias de Autorregulação da Aprendizagem para Ambientes Virtuais de Aprendizagem</h3>
+            <p class="pub__authors">Neo, A. V. B. S.; Moura, J. A. B.; Araújo, J. M. F. R.; Neo, G. S.; <b>Galvão Filho, K. J. A.</b>; Freitas Júnior, O. G.</p>
+            <p class="pub__src">Anais do XXXIII Workshop sobre Educação em Computação (WEI 2025), p. 1218.</p>
+          </article>
+
+          <article class="pub reveal" data-type="anais">
+            <div class="pub__meta"><span class="year">2025</span><span class="qualis">Qualis A3</span><span class="venue">WEI · CSBC 2025</span></div>
+            <h3>Construção de um Instrumento de Autorregulação Online: Uma Abordagem Unificada a partir de Oito Questionários</h3>
+            <p class="pub__authors">Neo, A. V. B. S.; Moura, J. A. B.; Araújo, J. M. F. R.; Neo, G. S.; <b>Galvão Filho, K. J. A.</b>; Freitas Júnior, O. G.</p>
+            <p class="pub__src">Anais do XXXIII Workshop sobre Educação em Computação (WEI 2025), p. 1207.</p>
+          </article>
+
+          <article class="pub reveal" data-type="periodico">
+            <div class="pub__meta"><span class="year">2025</span><span class="qualis">Qualis B4</span><span class="venue">Revista dos Mestrados Profissionais</span></div>
+            <h3>Revisão sobre a geração automática de questões na educação: técnicas, conjuntos de dados e métricas de avaliação</h3>
+            <p class="pub__authors">Neo, A. V. B. S.; Neo, G. S.; Santos, M. D. F.; <b>Galvão Filho, K. J. A.</b>; Freitas Junior, O. G.</p>
+            <p class="pub__src">RMP — Revista dos Mestrados Profissionais, v. 14, p. 55–75, 2025.</p>
+          </article>
+
+          <article class="pub reveal" data-type="periodico">
+            <div class="pub__meta"><span class="year">2025</span><span class="qualis">Qualis B4</span><span class="venue">Revista dos Mestrados Profissionais</span></div>
+            <h3>NeoDataset — Um conjunto de dados com User Stories e Story Points</h3>
+            <p class="pub__authors">Neo, G. S.; Neo, A. V. B. S.; <b>Galvão Filho, K. J. A.</b>; Moura, J. A. B.; Freitas Junior, O. G.</p>
+            <p class="pub__src">RMP — Revista dos Mestrados Profissionais, v. 13, p. 194–210, 2025.</p>
+          </article>
+
+          <article class="pub reveal" data-type="periodico">
+            <div class="pub__meta"><span class="year">2023</span><span class="qualis">Qualis A2</span><span class="venue">Caderno Pedagógico</span></div>
+            <h3>A uberização e a precarização do trabalho dos motoristas de aplicativos durante a pandemia de Covid-19: uma revisão literária</h3>
+            <p class="pub__authors">Santos, A. M.; Araujo, B. R. T.; <b>Galvão Filho, K. J. A.</b>; Furlan, F. M.</p>
+            <p class="pub__src">Caderno Pedagógico (Lajeado, online), v. 17, p. 81, 2023.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contato ===== -->
+    <section class="section" id="contato">
+      <div class="container contact reveal">
+        <div>
+          <p class="kicker">07 · Contato</p>
+          <h2>Vamos conversar?</h2>
+          <p class="contact__lead">Aberto a parcerias em pesquisa, projetos de extensão, orientações e colaborações em tecnologia educacional.</p>
+          <p class="contact__loc">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Parintins · Amazonas · Brasil
+          </p>
+        </div>
+        <ul class="contact__links">
+          <!-- TODO: substitua pelo seu e-mail público -->
+          <li><a href="mailto:seu-email@exemplo.com"><span>E-mail</span><b>seu-email@exemplo.com</b></a></li>
+          <li><a href="http://lattes.cnpq.br/9125472624330411" target="_blank" rel="noopener"><span>Currículo Lattes</span><b>9125472624330411</b></a></li>
+          <li><a href="https://orcid.org/0009-0001-1591-0272" target="_blank" rel="noopener"><span>ORCID</span><b>0009-0001-1591-0272</b></a></li>
+          <li><a href="https://www.linkedin.com/in/klebergalvaofilho/" target="_blank" rel="noopener"><span>LinkedIn</span><b>/in/klebergalvaofilho</b></a></li>
+          <li><a href="https://github.com/kgfilho" target="_blank" rel="noopener"><span>GitHub</span><b>@kgfilho</b></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Kleber José Araújo Galvão Filho</p>
+      <a href="#inicio" class="footer__top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
