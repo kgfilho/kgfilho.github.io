@@ -69,7 +69,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 }
 .nav.is-scrolled { border-bottom-color: var(--border); }
 .nav__inner { display: flex; align-items: center; gap: 1.5rem; height: 68px; }
-.nav__logo { display: flex; align-items: center; gap: .65rem; font-weight: 600; }
+.nav__logo { display: flex; align-items: center; gap: .65rem; font-weight: 600; white-space: nowrap; flex: none; }
 .nav__mark {
   display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px;
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
